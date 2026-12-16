@@ -136,3 +136,78 @@ footer{background:var(--panel);padding:34px 0}
 @media(max-width:800px){.shell{width:calc(100% - 32px)}.bar{min-height:65px}.brand{font-size:18px}.brand svg{width:24px;height:24px}.tools button{height:32px;width:32px}.homehero{grid-template-columns:1fr;gap:20px;padding:34px 0 24px}.hero-details{justify-self:start;max-width:100%}.homehero h1{font-size:clamp(58px,11vw,86px)}.homehero h2{font-size:28px}.actions{margin-top:18px}.showcase{border-radius:14px;padding:7px;margin-bottom:34px}.preview-header{padding:5px 5px 9px;min-height:42px}.preview-header>div{display:grid;gap:2px}.preview-header>div>span{font-size:11px}.preview-version{font-size:10px}.desktop{height:465px}.appwindow{width:88%;height:300px}.app-body{padding:14px}.section{padding:32px 0 44px}.section-head{display:block;margin-bottom:18px}.section-head p,.section-head a{margin-top:12px;display:block}.grid{grid-template-columns:1fr 1fr}.feature-grid .card{min-height:130px}.footer-layout{grid-template-columns:1fr}.footer-layout nav{flex-wrap:wrap;gap:13px}.hero{padding:36px 0 23px}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.feature-grid .card{min-height:108px;padding:34px 18px 15px}.feature-grid .card:before{left:18px;top:16px}.homehero h1{font-size:clamp(54px,12vw,68px)}.preview-version{display:none}.topbar{padding-inline:6px}.topbar button{padding-inline:4px;gap:4px}.topbar span,.topbar button{font-size:10px}.desktop{height:445px}.dock{gap:5px;padding:6px}.dock button{width:38px;height:38px}.dock svg{width:21px;height:21px}.appwindow{height:285px}.card,.panel{padding:18px}.row{gap:9px}.row strong{min-width:0;overflow-wrap:anywhere}td,th{padding:12px}.brand{font-size:17px}.brand svg{width:22px}.footer-layout nav a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.btn,.dock button,.card{transition:none!important}}
+
+/* V3.0: Aenivo development desktop, reconstructed from the VM reference. */
+:root{--accent:#bc9aff;--bg:#100d17;--panel:#171320;--soft:#20192d;--line:#30263f;--text:#f6f2fc;--muted:#b5a9c8}
+:root[data-theme=light]{--accent:#6845a6;--bg:#f7f5fb;--panel:#fff;--soft:#eee9f8;--line:#ded4ed;--text:#231d30;--muted:#665c78}
+.brand-mark{color:var(--accent)}
+.showcase{padding:9px;background:var(--panel)}
+.preview-actions{display:flex;align-items:center;gap:10px}
+.preview-actions>button{background:transparent;border-color:var(--line);font-size:20px;line-height:1;width:35px;height:35px;padding:0}
+.preview-actions>button:hover{background:var(--soft)}
+.desktop{--preview-accent:#bd91ff;height:auto;aspect-ratio:8/5;min-height:440px;position:relative;container-type:inline-size;border:1px solid #4b3465;border-radius:10px;background:#100819;isolation:isolate}
+.desktop .wall-art,.desktop[data-wall=violet] .wall-art{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 64%,#691cbd 0%,#361177 24%,#20103f 47%,#100b1e 72%,#0b0814 100%);overflow:hidden;z-index:-1}
+.desktop[data-wall=ocean] .wall-art{background:radial-gradient(ellipse at 50% 64%,#285990 0%,#1c3561 30%,#111e36 60%,#0b1224 100%)}
+.desktop[data-wall=forest] .wall-art{background:radial-gradient(ellipse at 50% 64%,#207c67 0%,#184d42 30%,#102a2e 61%,#09191a 100%)}
+.wall-art::before,.wall-art::after{display:none}
+.wall-waves{position:absolute;inset:0;--wave1:#1b0c35;--wave2:#160b2b;--wave3:#11091f;--wave4:#0c0815}
+.desktop[data-wall=ocean] .wall-waves{--wave1:#142546;--wave2:#102038;--wave3:#0d192e;--wave4:#0a1223}
+.desktop[data-wall=forest] .wall-waves{--wave1:#13352c;--wave2:#0f2b28;--wave3:#0c2223;--wave4:#09191b}
+.wall-waves i{position:absolute;inset:0;background:var(--wave1)}
+.wall-waves i:nth-child(2){background:var(--wave2)}
+.wall-waves i:nth-child(3){background:var(--wave3)}
+.wall-waves i:nth-child(4){background:var(--wave4)}
+.wall-brand{position:absolute;top:21.7%;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap;color:#fff;z-index:1;gap:0;text-align:center}
+.wall-brand .wall-logo{color:#b46bf7;width:10.3cqw;height:10cqw;min-width:65px;min-height:65px;filter:drop-shadow(0 7px 20px #7d2cec66)}
+.wall-logo path{fill:#ae62fa}
+.wall-brand strong{font-size:4cqw;font-weight:700;letter-spacing:-.018em;line-height:1.15;margin-top:1.9cqw;color:#f8f2ff}
+.wall-brand span{font-size:1.55cqw;color:#bca1db;font-weight:450;margin-top:1cqw}
+.desktop .topbar{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;height:4.5%;min-height:32px;padding:0 1.4%;background:#12101be8;backdrop-filter:blur(12px);border-bottom:1px solid #8051b594;color:#eae1f4;font-size:clamp(10px,1.05cqw,14px);line-height:1.1}
+.topbar .panel-left,.topbar .panel-right{display:flex;align-items:center;min-width:0;gap:clamp(9px,2.1cqw,30px)}
+.topbar .panel-right{justify-content:flex-end}
+.topbar .panel-left{gap:4cqw}
+.desktop .topbar span,.desktop .topbar button{font-size:inherit;font-weight:450;white-space:nowrap}
+.desktop .topbar button{border:0;padding:4px;background:transparent;color:#bfa1e8}
+.topbar .battery{color:#bfa1e8}
+.desktop .topbar button:hover{background:#b49af322}
+.topbar .network-status{display:flex;align-items:center;gap:6px;color:#75d7b5}
+.network-status i{width:8px;height:8px;border-radius:50%;background:#62d0aa}
+#notification-toggle{color:#d8c9ec!important;display:grid;place-items:center}
+#notification-toggle svg{width:18px;height:18px}
+#notification-panel{position:absolute;z-index:202;right:10px;top:44px;width:min(300px,90%);border:1px solid #74599b;background:#1b1429f5;color:#f0e9fc;box-shadow:0 12px 30px #0006;padding:17px;border-radius:12px}
+#notification-panel h3{margin:0 0 8px;font-size:16px}
+#notification-panel p,#notification-panel small{color:#b9aacc;margin:5px 0}
+.desktop .dock{padding:7px 15px;gap:15px;bottom:1.4%;background:#15101fcf;backdrop-filter:blur(18px);border:1px solid #7351ac;border-radius:18px;box-shadow:0 6px 20px #0004}
+.desktop .dock button{width:40px;height:40px;border:0;padding:0;background:transparent;color:#f5ecff;display:grid;place-items:center;box-shadow:none}
+.desktop .dock button>svg:not(.dock-logo){width:30px;height:30px;background:linear-gradient(150deg,#7f52bd,#503487);box-shadow:inset 0 0 0 1px #a985cf;border-radius:7px;padding:4px}
+.desktop .dock button>.dock-logo{height:32px;width:32px;color:#ae62fa}
+.desktop .dock button:hover{background:#9066c626}
+.desktop .dock i{bottom:-2px;width:4px;height:4px}
+.desktop .appwindow{background:#171321f5;border-color:#8064a77a;box-shadow:0 20px 65px #0804128c;border-radius:11px}
+.desktop .titlebar{background:#211a2e;border-color:#604b7b61;color:#eee6fb}
+.desktop .app-body{color:#f5effd}
+.desktop .app-body p,.desktop .app-body .row span{color:#bba9ce}
+.desktop .app-body .row{border-color:#71578c42}
+.desktop .app-body button,.desktop .app-body input,.desktop .app-body select{background:#2b2140;border-color:#684d89}
+.desktop .app-body a{color:var(--preview-accent)}
+.desktop .window-controls button{color:#c9b8e5}
+.desktop #launcher{top:calc(max(4.5%,32px) + 8px);background:#191326f5;border-color:#6e508f}
+.desktop .launcher-grid button{background:#2a2040;border-color:#755a9844}
+.desktop .launcher-grid button:hover{background:#4a3569}
+.system-brand{display:flex;align-items:center;gap:14px;margin-bottom:15px}
+.system-brand h3,.system-brand p{margin:0}
+.system-brand img{width:58px;height:58px;object-fit:contain}
+.real-gallery{max-width:1060px;padding:15px}
+.real-gallery img,.photo-preview{display:block;width:100%;height:auto;border-radius:9px;border:1px solid #6d55964d}
+.real-gallery h2{margin:18px 4px 5px;font-size:24px}
+.real-gallery p,.real-gallery>a:last-child{margin-left:4px}
+.desktop:fullscreen,.desktop.expanded-preview{width:100%;height:100%;max-height:none;aspect-ratio:auto;border:0;border-radius:0}
+.desktop:fullscreen .wall-brand strong{font-size:clamp(35px,4vw,72px)}
+.desktop:fullscreen .wall-brand .wall-logo{width:clamp(90px,10vw,180px);height:clamp(90px,10vw,180px)}
+.desktop:fullscreen .wall-brand span{font-size:clamp(16px,1.5vw,25px)}
+@media(max-width:800px){.desktop{min-height:440px;aspect-ratio:auto;height:440px}.wall-brand strong{font-size:clamp(28px,5.2cqw,44px)}.wall-brand span{font-size:14px}.wall-brand .wall-logo{width:75px;height:75px}.desktop .topbar .metrics,.desktop .topbar .battery{display:none}.desktop .topbar .panel-right{gap:7px}.desktop .dock{gap:8px;padding:6px 10px}.desktop .dock button{width:35px;height:35px}.desktop .dock button>svg:not(.dock-logo){width:27px;height:27px}.desktop .dock button>.dock-logo{width:27px;height:27px}.appwindow{height:300px}}
+@media(max-width:520px){.desktop{min-height:420px;height:420px}.desktop .topbar{height:32px;padding:0 5px;gap:3px}.network-status{font-size:0!important}.network-status i{width:6px;height:6px}.desktop .topbar .panel-right{gap:4px}.desktop .dock{gap:6px}.wall-brand{top:25%}.wall-brand strong{font-size:29px}.appwindow{height:280px}.preview-actions{gap:4px}.preview-header>div>span{max-width:190px}.desktop .titlebar{padding-left:9px}}
+.wall-waves i:nth-child(1){clip-path:polygon(0.00% 69.00%,1.29% 69.44%,2.57% 70.11%,3.86% 70.91%,5.14% 71.71%,6.43% 72.40%,7.71% 72.87%,9.00% 73.00%,10.86% 72.75%,12.71% 72.20%,14.57% 71.43%,16.43% 70.55%,18.29% 69.62%,20.14% 68.74%,22.00% 68.00%,23.71% 67.34%,25.43% 66.67%,27.14% 66.01%,28.86% 65.38%,30.57% 64.82%,32.29% 64.35%,34.00% 64.00%,35.71% 63.83%,37.43% 63.85%,39.14% 63.98%,40.86% 64.14%,42.57% 64.25%,44.29% 64.23%,46.00% 64.00%,47.43% 63.54%,48.86% 62.91%,50.29% 62.15%,51.71% 61.34%,53.14% 60.50%,54.57% 59.71%,56.00% 59.00%,58.00% 58.32%,60.00% 57.61%,62.00% 56.90%,64.00% 56.24%,66.00% 55.68%,68.00% 55.25%,70.00% 55.00%,71.29% 54.90%,72.57% 54.90%,73.86% 55.02%,75.14% 55.27%,76.43% 55.67%,77.71% 56.24%,79.00% 57.00%,80.57% 58.05%,82.14% 59.42%,83.71% 60.99%,85.29% 62.64%,86.86% 64.27%,88.43% 65.76%,90.00% 67.00%,91.43% 68.02%,92.86% 68.94%,94.29% 69.76%,95.71% 70.47%,97.14% 71.08%,98.57% 71.59%,100% 72%,100% 100%,0% 100%)}
+.wall-waves i:nth-child(2){clip-path:polygon(0.00% 83.00%,1.71% 82.55%,3.43% 81.94%,5.14% 81.21%,6.86% 80.41%,8.57% 79.57%,10.29% 78.76%,12.00% 78.00%,14.14% 77.26%,16.29% 76.48%,18.43% 75.70%,20.57% 74.93%,22.71% 74.21%,24.86% 73.56%,27.00% 73.00%,28.86% 72.59%,30.71% 72.33%,32.57% 72.14%,34.43% 71.98%,36.29% 71.78%,38.14% 71.47%,40.00% 71.00%,42.29% 70.28%,44.57% 69.34%,46.86% 68.29%,49.14% 67.22%,51.43% 66.25%,53.71% 65.47%,56.00% 65.00%,57.71% 64.80%,59.43% 64.78%,61.14% 64.93%,62.86% 65.23%,64.57% 65.69%,66.29% 66.28%,68.00% 67.00%,69.71% 67.95%,71.43% 69.18%,73.14% 70.58%,74.86% 72.06%,76.57% 73.52%,78.29% 74.86%,80.00% 76.00%,81.43% 76.99%,82.86% 77.95%,84.29% 78.84%,85.71% 79.63%,87.14% 80.27%,88.57% 80.74%,90.00% 81.00%,91.43% 80.97%,92.86% 80.64%,94.29% 80.12%,95.71% 79.50%,97.14% 78.87%,98.57% 78.34%,100% 78%,100% 100%,0% 100%)}
+.wall-waves i:nth-child(3){clip-path:polygon(0.00% 84.00%,2.00% 83.92%,4.00% 83.82%,6.00% 83.69%,8.00% 83.55%,10.00% 83.39%,12.00% 83.20%,14.00% 83.00%,16.00% 82.74%,18.00% 82.41%,20.00% 82.06%,22.00% 81.70%,24.00% 81.38%,26.00% 81.14%,28.00% 81.00%,30.00% 80.94%,32.00% 80.92%,34.00% 80.96%,36.00% 81.06%,38.00% 81.26%,40.00% 81.57%,42.00% 82.00%,43.86% 82.63%,45.71% 83.47%,47.57% 84.43%,49.43% 85.45%,51.29% 86.43%,53.14% 87.31%,55.00% 88.00%,56.29% 88.57%,57.57% 89.10%,58.86% 89.56%,60.14% 89.91%,61.43% 90.13%,62.71% 90.17%,64.00% 90.00%,65.86% 89.52%,67.71% 88.72%,69.57% 87.73%,71.43% 86.64%,73.29% 85.58%,75.14% 84.66%,77.00% 84.00%,78.71% 83.57%,80.43% 83.26%,82.14% 83.06%,83.86% 82.96%,85.57% 82.92%,87.29% 82.94%,89.00% 83.00%,90.57% 83.15%,92.14% 83.41%,93.71% 83.75%,95.29% 84.13%,96.86% 84.49%,98.43% 84.79%,100% 85%,100% 100%,0% 100%)}
+.wall-waves i:nth-child(4){clip-path:polygon(0.00% 91.00%,2.00% 90.89%,4.00% 90.73%,6.00% 90.54%,8.00% 90.34%,10.00% 90.17%,12.00% 90.05%,14.00% 90.00%,15.57% 90.02%,17.14% 90.08%,18.71% 90.18%,20.29% 90.33%,21.86% 90.51%,23.43% 90.73%,25.00% 91.00%,27.00% 91.30%,29.00% 91.62%,31.00% 91.99%,33.00% 92.40%,35.00% 92.87%,37.00% 93.40%,39.00% 94.00%,40.86% 94.78%,42.71% 95.76%,44.57% 96.83%,46.43% 97.90%,48.29% 98.85%,50.14% 99.59%,52.00% 100.00%,54.86% 100.00%,57.71% 99.94%,60.57% 99.61%,63.43% 99.11%,66.29% 98.48%,69.14% 97.77%,72.00% 97.00%,73.86% 96.08%,75.71% 94.96%,77.57% 93.71%,79.43% 92.41%,81.29% 91.14%,83.14% 89.98%,85.00% 89.00%,86.29% 88.17%,87.57% 87.39%,88.86% 86.69%,90.14% 86.08%,91.43% 85.59%,92.71% 85.22%,94.00% 85.00%,94.86% 84.99%,95.71% 85.19%,96.57% 85.54%,97.43% 85.97%,98.29% 86.40%,99.14% 86.77%,100% 87%,100% 100%,0% 100%)}
